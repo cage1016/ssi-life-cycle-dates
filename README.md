@@ -2,7 +2,7 @@
 
 [![SSI Crawling](https://github.com/cage1016/ssi-life-cycle-dates/actions/workflows/crawling.yml/badge.svg)](https://github.com/cage1016/ssi-life-cycle-dates/actions/workflows/crawling.yml)
 
-update: 2026-12-01 14:47:20.106419512 +0800 CST
+update: 2026-12-02 21:52:09.466067165 +0800 CST
 
 
 
